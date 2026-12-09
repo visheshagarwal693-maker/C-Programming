@@ -1,49 +1,76 @@
-# C Programming
+# C & C++ Programming
 
-Welcome to my C Programming repository!
+Welcome to my programming repository! 🚀
 
-This repository contains my C programming practice codes, covering fundamental concepts and problem-solving exercises. I am continuously updating it as I learn and explore new topics.
+This repository contains my practice programs, coding exercises, and learning progress in **C and C++ programming**. It covers fundamental programming concepts, problem-solving techniques, and Object-Oriented Programming (OOP).
 
-## 📚 Topics Covered
+## 📂 Repository Structure
 
+This repository is organized into two separate branches:
+
+| Branch | Description |
+|---|---|
+| `main` | C Programming |
+| `cpp-programming` | C++ Programming |
+
+## 💻 C Programming
+
+Topics covered include:
+
+- Basics of C Programming
+- Variables and Data Types
 - Functions
-- Recursion
 - Arrays (1D and 2D)
-- Strings
-- Patterns
-- Structures
+- Strings and String Functions
 - Pointers
-- Basic Problem Solving
+- Recursion
+- Structures
+- Patterns and Problem Solving
 
-## 📁 Repository Structure
+## ⚡ C++ Programming
 
-```text
-C-Programming/
-│
-├── Functions/
-├── Patterns/
-├── Practice/
-├── Recursion/
-├── Structures/
-├── array1D/
-├── array2D/
-└── string/
-```
+Topics covered include:
 
-## 🛠️ Language & Tools
+- Basics of C++
+- Classes and Objects
+- Constructors and Destructors
+- Copy Constructor
+- Encapsulation
+- Abstraction
+- Access Modifiers
+- Inheritance
+  - Single Inheritance
+  - Multiple Inheritance
+  - Multilevel Inheritance
+  - Hierarchical Inheritance
+  - Hybrid Inheritance
+  - Multipath Inheritance
+- Function Overloading
+- Operator Overloading
+- Virtual Functions
+- Pointers in OOP
+- Static Data Members
 
-- **Language:** C
+## 🛠️ Languages & Tools
+
+- **Languages:** C, C++
 - **IDE:** Visual Studio Code
-- **Compiler:** GCC
+- **Compiler:** GCC / G++
 
 ## 🎯 Purpose
 
-The main goal of this repository is to document my C programming journey, strengthen my programming fundamentals, and improve my logical thinking and problem-solving skills.
+The main objective of this repository is to:
 
-## 🚀 Continuous Learning
+- Strengthen programming fundamentals.
+- Improve logical thinking and problem-solving skills.
+- Practice Data Structures and programming concepts.
+- Build a strong foundation in software and embedded systems development.
+- Maintain a record of my programming journey.
 
-This repository will be updated regularly with new programs, concepts, and practice problems as I continue learning.
+## 📈 Continuous Learning
+
+This repository is continuously updated as I learn new concepts, solve problems, and improve my programming skills.
 
 ---
 
-**Learning, Practicing, and Improving — One Program at a Time!**
+**Thank you for visiting my repository!**
